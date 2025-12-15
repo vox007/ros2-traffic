@@ -1,0 +1,55 @@
+# Example parameters for debugging fleet_adapter
+# Use with: ros2 run rmf_fleet_adapter full_control --ros-args --params-file example_debug_params.yaml
+
+/**:
+  ros__parameters:
+    fleet_name: "example_fleet"
+
+    # Vehicle traits
+    linear_velocity: 0.5
+    linear_acceleration: 0.75
+    angular_velocity: 0.6
+    angular_acceleration: 1.5
+    footprint_radius: 0.3
+    vicinity_radius: 1.0
+
+    # Battery parameters
+    battery_voltage: 12.0
+    battery_capacity: 24.0
+    battery_charging_current: 5.0
+
+    # Mechanical parameters
+    mass: 20.0
+    moment_of_inertia: 10.0
+    friction_coefficient: 0.22
+
+    # Power parameters
+    ambient_power_drain: 20.0
+    tool_power_drain: 0.0
+
+    # Task parameters
+    recharge_threshold: 0.2
+    recharge_soc: 1.0
+    drain_battery: false
+    finishing_request: "charge"  # Options: charge, park, nothing
+
+    # Behavior flags
+    perform_loop: true
+    perform_deliveries: true
+    perform_cleaning: false
+
+    # Delay threshold
+    disable_delay_threshold: false
+    delay_threshold: 10.0
+
+    # Responsive wait
+    enable_responsive_wait: true
+
+    # Server URI (optional)
+    # server_uri: "ws://localhost:8000"
+
+    # Experimental features
+    # experimental_lift_watchdog_service: "/lift_watchdog"
+
+    # Navigation graph - YOU MUST UPDATE THIS PATH
+    # nav_graph_file: "/path/to/your/navigation_graph.yaml"
